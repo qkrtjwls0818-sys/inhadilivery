@@ -1,0 +1,6 @@
+{
+  "name": "인하배달 (InhaDelivery)",
+  "description": "인하공전 재학생끼리 배달비 0원 도전 — 교내 수령지 기반 실시간 N빵 공동배달 플랫폼",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
